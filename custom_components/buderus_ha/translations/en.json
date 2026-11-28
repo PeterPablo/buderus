@@ -119,7 +119,7 @@
       "heating_circuit_comfort_level": { "name": "Heating circuit Comfort level" }
     },
     "select": {
-      "heating_circuit_control_type": { "name": "Heating circuit control type", "state": { "wdcoptimized": "Weather-compensated (optimized)", "wdcsimplified": "Weather-compensated (simple)" } },
+      "heating_circuit_control_type": { "name": "Heating circuit control type", "state": { "wdcoptimized": "Weather-compensated (optimized)", "wdcsimplified": "Weather-compensated (simple)", "isrc": "Room-led" } },
       "dhw_operation_mode": { "name": "DHW operation mode", "state": { "eco": "Eco+", "high": "Comfort", "low": "Eco", "off": "Off", "ownprogram": "Auto" } }
     },
     "switch": {

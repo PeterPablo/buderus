@@ -58,7 +58,7 @@
       "heat_pump_type": { "name": "Wärmepumpentyp", "state": { "air_water": "Luft/Wasser", "exhaust_air_water": "Abluft/Wasser", "liquid_water": "Sole/Wasser" } },
       "heat_source_type": { "name": "Wärmeerzeugertyp", "state": { "gas_boiler": "Gaskessel", "heatpump": "Wärmepumpe", "no_appliance": "Kein Gerät", "oil_boiler": "Ölkessel", "e_boiler": "Elektrokessel", "unknown_boiler": "Unbekannter Kessel" } },
       "heating_circuit_heating_type": { "name": "Heizkreis Heizart", "state": { "convector": "Konvektor", "floor": "Fußbodenheizung", "radiator": "Heizkörper" } },
-      "heating_circuit_control_type": { "name": "Heizkreis Regelungsart", "state": { "wdcoptimized": "Außentemperaturgeführt optimiert", "wdcsimplified": "Außentemperaturgeführt einfach" } },
+      "heating_circuit_control_type": { "name": "Heizkreis Regelungsart", "state": { "wdcoptimized": "Außentemperaturgeführt optimiert", "wdcsimplified": "Außentemperaturgeführt einfach", "isrc": "Einzelraumgeführt" } },
       "heating_circuit_switch_program_mode": { "name": "Heizkreis Zeitprogramm-Modus", "state": { "free": "Frei", "level": "Temperaturniveau" } },
       "gateway_data_processing_status": { "name": "Gateway Datenverarbeitungsstatus", "state": { "completed": "Abgeschlossen", "in_progress": "In Bearbeitung" } },
       "gateway_timezone": { "name": "Gateway Zeitzone" },
@@ -119,7 +119,7 @@
       "heating_circuit_comfort_level": { "name": "Heizkreis Stufe Komfort" }
     },
     "select": {
-      "heating_circuit_control_type": { "name": "Heizkreis Regelungsart", "state": { "wdcoptimized": "Witterungsgeführt (optimiert)", "wdcsimplified": "Witterungsgeführt (einfach)" } },
+      "heating_circuit_control_type": { "name": "Heizkreis Regelungsart", "state": { "wdcoptimized": "Witterungsgeführt (optimiert)", "wdcsimplified": "Witterungsgeführt (einfach)", "isrc": "Einzelraumgeführt" } },
       "dhw_operation_mode": { "name": "Warmwasser Betriebsart", "state": { "eco": "Eco+", "high": "Komfort", "low": "Eco", "off": "Aus", "ownprogram": "Auto" } }
     },
     "switch": {
